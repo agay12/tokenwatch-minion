@@ -1,0 +1,3 @@
+[approval] save_alert {'note': 'COR check: price $0.0009496 liquidity $138258.6'} -> yes
+[tool] save_alert(...)
+reply: openminion: [act] closure judgment unavailable; turn marked unverified and stopped. Inspect the closure judge before retrying; earlier tool side effects may exist.

@@ -1,0 +1,5 @@
+.venv/
+.openminion/
+.tokenwatch/
+__pycache__/
+*.pyc

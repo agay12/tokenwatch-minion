@@ -1,0 +1,12 @@
+[tool] check_token('COR')
+{
+  "symbol": "COR",
+  "verdict": "calm",
+  "price_usd": 0.0009496,
+  "liquidity_usd": 138258.6,
+  "summary": "The token COR is on the Ethereum blockchain. It is listed on Uniswap. You can find more details about the token at the following URL: [Cortensor](https://dexscreener.com/ethereum/0x8981dc572dfb436d7d23f1287dee031f833234b9). The current price of COR is $0.0009496 USD. The liquidity for COR is $138,258.6 USD. The volume of COR for the last 24 hours is $174.12 USD. The token has not moved compared to its baseline price.",
+  "next_step": "see summary"
+}
+grounding: {"passed": true, "checks": {"symbol_matches": true, "price_matches": true, "liquidity_matches": true}}
+baseline updated for COR
+run_id=f3278a3b744543399ef265e9e4333a19 session=tokenwatch thread=tokenwatch:2097098536194b7cbb733c4184fc31ae elapsed=440.2s
